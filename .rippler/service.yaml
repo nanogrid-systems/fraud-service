@@ -1,0 +1,3 @@
+service: fraud-service
+dependencies:
+  - rules-engine
